@@ -6,20 +6,30 @@
 ### To reverse engineering the product and prototyping the same in 3D printer.
 
 ## REQUIREMENTS:
+### ● Virtual Labs software.
 ### ●	CURA 4.0 Software
 ### ●	 Autodesk Fusion 360
 ### ●	 System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
 1.Observe the product and take photos from all views.
+
 2.Disassemble it into the body and the felt pad.
+
 3.List the parts with material and function (bill of materials).
+
 4.Measure the dimensions with a vernier caliper and scale.
+
 5.Draw a hand sketch with the dimensions.
+
 6.Model the body in CAD: sketch, extrude, shell, then add the rim, fillets and notches.
+
 7.Model the felt pad: sketch, extrude, fillet.
+
 8.Assemble the pad inside the body.
+
 9.Compare the model with the real product and correct any errors.
+
 10.Apply materials and render the model. Upload the files to GitHub and submit the link on the LMS.
 
 
