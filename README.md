@@ -1,6 +1,6 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex. 4 - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 12/12/2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -11,32 +11,27 @@
 ### ●	 System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### Step 1.:- Duplicate all the geometric features for the given object using vernier caliper, measuring tapes or any instruments provided
-### Step 2.:- Design the geometric features in 3D using auto desk fusion 360.
-### Step 3.:- Save the file and export as .stl
-### Step 4.:- Check all Electrical connections in the 3D printer.
-### Step 5.:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option.
-### Step 6.:- Select the Pan option and select the extruder (left or right) for printing the design.
-### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
-### Step 8.:- select the Scale option for design scale according to build tack plate area and then
-### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
-  ###   ●	Switch on the 3d printer.
-  ###   ●	Place your Pen drive in USB.
-  ###   ●	Clean your surface bed plate.
-  ###   ●	Load your filament into the required extruder as per the requirement.
-  ###   ●	Wait until the nozzle & bed plate comes into the required temperature.
-  ###   ●	Close the doors of the 3d printer.
-  ###   ●	Open the file from the USB storage and select the Print option.
+1.Observe the product and take photos from all views.
+2.Disassemble it into the body and the felt pad.
+3.List the parts with material and function (bill of materials).
+4.Measure the dimensions with a vernier caliper and scale.
+5.Draw a hand sketch with the dimensions.
+6.Model the body in CAD: sketch, extrude, shell, then add the rim, fillets and notches.
+7.Model the felt pad: sketch, extrude, fillet.
+8.Assemble the pad inside the body.
+9.Compare the model with the real product and correct any errors.
+10.Apply materials and render the model. Upload the files to GitHub and submit the link on the LMS.
+
 
 ## Input:
+<img width="840" height="738" alt="Screenshot 2026-12-19 131008" src="https://github.com/user-attachments/assets/f7a334a7-f2ae-4c5e-8fd9-0c49df7af034" />
 
 ### Output:
+<img width="1182" height="895" alt="image" src="https://github.com/user-attachments/assets/41e8ee78-9999-4415-a5f8-08796642e9b0" />
 
 
-### Name:
-### Register Number:
+### Name: Shuban S
+### Register Number: 212226040511
 
 ## RESULT:
-###   Thus the given product is reverse engineered and prototyped using 3D Printer.
+Thus the given product is reverse engineered and prototyped using 3D Printer.
